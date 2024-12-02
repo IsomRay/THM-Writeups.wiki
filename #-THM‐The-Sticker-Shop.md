@@ -1,6 +1,4 @@
 
-# THM-The Sticker Shop
-
 ![image](https://github.com/user-attachments/assets/3b255cef-f143-4adb-b420-d2da221b3dce)
 
 Can you gain access to the Sticker shops flag?
